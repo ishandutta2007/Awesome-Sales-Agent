@@ -83,6 +83,12 @@ To rank as a top-tier **Autonomous Sales Agent**, tools in this list typically p
   *Keywords: Inbound AI SDR, Website Conversion Agent.*  
   AI-powered sales agent focused on real-time website visitor qualification and meeting booking.
 
+### Agent-Assisted Sales Workspaces
+
+- **[Lead Scorer](https://lead-scorer.com/mcp-server)**\
+  *Keywords: B2B Lead Qualification, Human-Reviewed Outreach, Sales Pipeline.*\
+  Connect an AI agent to a shared B2B marketing and sales workspace through OAuth. Teams can monitor their market, schedule approved LinkedIn content, score prospects against each offer, prepare outreach drafts for review, and track opportunities through close. The [companion plugin](https://github.com/nymphar-ai/lead-scorer-plugin) includes 32 workflow skills.
+
 ---
 
 ## 🛠️ Open-Source GitHub Projects: Build Your Own AI SDR
