@@ -82,6 +82,7 @@ To rank as a top-tier **Autonomous Sales Agent**, tools in this list typically p
 - **[Qualified (Piper)](https://www.qualified.com/)**  
   *Keywords: Inbound AI SDR, Website Conversion Agent.*  
   AI-powered sales agent focused on real-time website visitor qualification and meeting booking.
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 ---
 
